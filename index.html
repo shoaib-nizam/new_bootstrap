@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="data:image/jpeg;base64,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"  style="height: 33vh;"  class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>First slide label</h5>
+          <p>Some representative placeholder content for the first slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://img.freepik.com/premium-psd/psd-free-fashion-web-slider-instagram-e-commerce-banner-design-template_839034-333.jpg"  style="height: 33vh;" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Second slide label</h5>
+          <p>Some representative placeholder content for the second slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://img.freepik.com/free-psd/science-template-design_23-2150370994.jpg"  style="height: 33vh;" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <div class="card-group">
+    <div class="card">
+      <img src="https://t3.ftcdn.net/jpg/06/12/00/18/360_F_612001823_TkzT0xmIgagoDCyQ0yuJYEGu8j6VNVYT.jpg" style="height: 12vh;" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text"This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Add to Cart</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cdn.thewirecutter.com/wp-content/media/2024/05/runningshoesforyou-2048px-2251.jpg?auto=webp&quality=75&width=1024"style="height: 12vh;"  class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Add to Cart</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.shutterstock.com/image-photo/white-sneaker-sport-shoe-on-260nw-2155395817.jpg" style="height: 12vh;" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+        <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
